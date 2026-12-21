@@ -1,2 +1,2 @@
-# stargazers-log
+# Personal Code
 A common repository.
